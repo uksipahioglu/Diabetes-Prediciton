@@ -61,11 +61,11 @@ pip install pandas numpy matplotlib seaborn scikit-learn
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/YOUR_USERNAME/diabetes-prediction-adaboost.git
+   git clone https://github.com/uksipahioglu/Diabetes-Prediciton.git
    ```
 2. Navigate into the project folder:
    ```bash
-   cd diabetes-prediction-adaboost
+   cd Diabetes-Prediction
    ```
 3. Run the script:
    ```bash
