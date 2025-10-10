@@ -15,7 +15,7 @@ The goal is to build an effective classification model and compare the performan
   - Random Forest  
   - Support Vector Machine (SVM)  
   - K-Nearest Neighbors (KNN)  
-  - AdaBoost (Base & Tuned)  
+  - AdaBoost  
 
 ---
 
@@ -39,13 +39,13 @@ The goal is to build an effective classification model and compare the performan
 
 | Model | Accuracy |
 |--------|-----------|
-| AdaBoost (Tuned) | 0.81 |
-| Random Forest | 0.79 |
-| SVM | 0.77 |
-| Logistic Regression | 0.76 |
-| KNN | 0.72 |
+| AdaBoost (Tuned) | 0.766234 |
+| Logistic Regression | 0.753247 |
+| SVM | 0.727273 |
+| Random Forest | 0.720779 |
+| KNN | 0.694805 |
 
-> 🧠 AdaBoost (Tuned) achieved the best overall performance in predicting diabetes.
+> 🧠 AdaBoost achieved the best overall performance in predicting diabetes.
 
 ---
 
@@ -61,29 +61,29 @@ pip install pandas numpy matplotlib seaborn scikit-learn
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/YOUR_USERNAME/diabetes-prediction-adaboost.git
+   git clone https://github.com/uksipahioglu/Diabetes-Prediciton.git
    ```
 2. Navigate into the project folder:
    ```bash
-   cd diabetes-prediction-adaboost
+   cd Diabetes-Prediction
    ```
 3. Run the script:
    ```bash
-   python "Diabetes Prediction Using AdaBoost and Model Comparison.py"
+   python "Diabetes Prediction.py"
    ```
 
 ---
 
-## 📉 Example Visualization
+## 📊 Model Performance Visualization
 
-The project includes visual comparisons of model performance using bar plots:
+Below is the Accuracy Score comparison between different models:
 
-![Example Output](https://user-images.githubusercontent.com/your-screenshot-link.png)
+![Model Accuracy Comparison](Diabetes-Prediction/diabete_graphic.png)
 
 ---
 
 ## 👨‍💻 Author
 
-**Umut Kıvanç**  
-📧 Contact: [your-email@example.com]  
+**Umut Kıvanç Sipahioğlu**  
+📧 Contact: [uk.sipahioglu22@gmail.com]  
 📍 Project Type: Machine Learning / Classification  
