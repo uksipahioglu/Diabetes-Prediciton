@@ -74,16 +74,16 @@ pip install pandas numpy matplotlib seaborn scikit-learn
 
 ---
 
-## 📉 Example Visualization
+## 📊 Model Performance Visualization
 
-The project includes visual comparisons of model performance using bar plots:
+Below is the R² Score comparison between different models:
 
-![Example Output](https://user-images.githubusercontent.com/your-screenshot-link.png)
+![Models R2 Comparison](diabete.png)
 
 ---
 
 ## 👨‍💻 Author
 
-**Umut Kıvanç**  
-📧 Contact: [your-email@example.com]  
+**Umut Kıvanç Siaphioğlu**  
+📧 Contact: [uk.sipahioglu22@gmail.com]  
 📍 Project Type: Machine Learning / Classification  
