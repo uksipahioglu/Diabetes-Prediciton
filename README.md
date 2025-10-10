@@ -39,13 +39,13 @@ The goal is to build an effective classification model and compare the performan
 
 | Model | Accuracy |
 |--------|-----------|
-| AdaBoost (Tuned) | 0.81 |
-| Random Forest | 0.79 |
-| SVM | 0.77 |
-| Logistic Regression | 0.76 |
-| KNN | 0.72 |
+| AdaBoost | 0.766234 |
+| Logistic Regression | 0.753247 |
+| SVM | 0.727273 |
+| Random Forest | 0.727273 |
+| KNN | 0.694805 |
 
-> 🧠 AdaBoost (Tuned) achieved the best overall performance in predicting diabetes.
+> 🧠 AdaBoost achieved the best overall performance in predicting diabetes.
 
 ---
 
