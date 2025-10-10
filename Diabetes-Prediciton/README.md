@@ -78,7 +78,7 @@ pip install pandas numpy matplotlib seaborn scikit-learn
 
 Below is the Accuracy Score comparison between different models:
 
-![Model Accuracy Comparison](Diabetes-Prediction/diabete_graphic.png)
+![Model Accuracy Comparison](https://github.com/uksipahioglu/Diabetes-Prediciton/blob/main/Diabetes-Prediciton/diabete_graphic.png)
 
 ---
 
