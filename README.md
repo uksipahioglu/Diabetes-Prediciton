@@ -15,7 +15,7 @@ The goal is to build an effective classification model and compare the performan
   - Random Forest  
   - Support Vector Machine (SVM)  
   - K-Nearest Neighbors (KNN)  
-  - AdaBoost (Base & Tuned)  
+  - AdaBoost   
 
 ---
 
